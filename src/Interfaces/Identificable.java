@@ -4,10 +4,6 @@
  */
 package Interfaces;
 
-/**
- *
- * @author agusi
- */
-public interface Identificable {
-    
+public interface Identificable <ID> {
+    ID getId();
 }

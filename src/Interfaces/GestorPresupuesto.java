@@ -3,11 +3,9 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
  */
 package Interfaces;
+import java.io.IOException;
 
-/**
- *
- * @author agusi
- */
 public interface GestorPresupuesto {
-    
+    double calcularPresupuesto();
+    String exportarAltoPresupuesto(String rutaTxt)throws IOException;
 }
